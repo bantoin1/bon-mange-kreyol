@@ -1,26 +1,51 @@
 @import "tailwindcss";
-
+ 
+/* Make Tailwind's dark: classes follow the .dark class that next-themes puts on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+ 
+/* ---------- Light theme (default) ---------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f7ff;   /* page background: very light blue */
+  --surface: #ffffff;      /* navbar, cards */
+  --foreground: #0b1b4d;   /* main text: deep navy */
+  --muted: #5b6587;        /* secondary text */
+  --border: #dde3f5;
+  --primary: #00209f;      /* Haitian flag blue */
+  --primary-foreground: #ffffff;
+  --accent: #d21034;       /* Haitian flag red */
+  --accent-foreground: #ffffff;
 }
-
+ 
+/* ---------- Dark theme ---------- */
+.dark {
+  --background: #060b1f;   /* almost-black navy */
+  --surface: #0e1633;      /* navbar, cards */
+  --foreground: #e8ecfa;   /* main text: soft white */
+  --muted: #9aa4c7;
+  --border: #1e2a52;
+  --primary: #4d6bff;      /* brighter flag blue so it shows on dark */
+  --primary-foreground: #ffffff;
+  --accent: #ff5a6e;       /* brighter flag red so it shows on dark */
+  --accent-foreground: #ffffff;
+}
+ 
+/* Turn the variables into Tailwind classes: bg-surface, text-primary, border-border, etc. */
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+ 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
+ 

@@ -1,0 +1,6 @@
+restaurant_id,restaurant_name,address,phone,email,description,image_url
+1,Lakay Grill,"1245 NE 2nd Ave, Miami, FL 33132",305-555-0142,info@lakaygrill.com,"Family-run grill serving griot, tasso, and fritay the way grandma made it in Port-au-Prince.",/restaurants/lakay-grill.jpg
+2,Bon Gou Kreyol,"887 Flatbush Ave, Brooklyn, NY 11226",718-555-0193,hello@bongoukreyol.com,Classic Haitian home cooking with daily specials and fresh pikliz on every table.,/restaurants/bon-gou-kreyol.jpg
+3,Pwason Lanmè,"402 Blue Hill Ave, Boston, MA 02121",617-555-0117,contact@pwasonlanme.com,"Seafood-focused kitchen known for lambi, pwason fri, and kalalou.",/restaurants/pwason-lanm.jpg
+4,Chez Manman Rose,"5510 NW 7th Ave, Miami, FL 33127",305-555-0168,manmanrose@gmail.com,"Cozy spot for Saturday soup joumou, legim, and homemade desserts.",/restaurants/chez-manman-rose.jpg
+5,Ti Kay Fritay,"219 Nostrand Ave, Brooklyn, NY 11205",718-555-0124,orders@tikayfritay.com,"Late-night fritay stand: akra, marinad, bannann peze, and fried pork.",/restaurants/ti-kay-fritay.jpg

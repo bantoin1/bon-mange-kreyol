@@ -1,0 +1,4 @@
+# Keep the setup scripts runnable on every system, whatever the local Git settings:
+# bash needs LF line endings, Windows batch files need CRLF.
+*.sh  text eol=lf
+*.bat text eol=crlf
