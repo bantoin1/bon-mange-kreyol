@@ -13,7 +13,7 @@ export default async function OrderDetailsPage({
     <main className="p-8">
       <h1 className="text-2xl font-bold">Order Details</h1>
       <Link href="/customer/orders" className="text-blue-500 hover:underline">
-        &larr; Back to Orders
+        Back to Orders
       </Link>
 
       <Suspense fallback={<p>Loading order details.</p>}>

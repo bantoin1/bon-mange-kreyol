@@ -10,12 +10,15 @@ type Field = {
   options?: { label: string; value: string }[];
   step?: string;
   min?: string;
+  required?: boolean;
+  pattern?: "[0-9]{3}-[0-9]{3}-[0-9]{4}";
+  placeholder?: string;
 };
 
 type FormDialogProps = {
   buttonLabel: string;
   fields: Field[];
-  onSubmit: (formData: FormData) => Promise<void> | void;
+  onSubmit: (formData: FormData) => Promise<any>;
 };
 
 export default function FormDialog({
@@ -26,8 +29,15 @@ export default function FormDialog({
   const [isOpen, setIsOpen] = useState(false);
 
   async function handleAction(formData: FormData) {
-    await onSubmit(formData);
-    setIsOpen(false);
+    const error = await onSubmit(formData);
+    if(error?.success===false){
+      alert(error.message);
+    }
+    else{
+      alert("Form submitted successfully!");
+      setIsOpen(false);
+    }
+    
   }
 
   return (
@@ -81,6 +91,9 @@ export default function FormDialog({
                         defaultValue={field.defaultValue}
                         step={field.step}
                         min={field.min}
+                        required={field.required}
+                        pattern={field.pattern}
+                        placeholder={field.placeholder}
                         className="w-full border rounded-lg px-3 py-2 dark:bg-gray-700"
                       />
                     )}

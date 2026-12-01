@@ -52,8 +52,8 @@ async function RestaurantList() {
           <tr key={r.restaurant_id}>
             <td>{r.restaurant_name}</td>
             <td>{r.address}</td>
-            <td>{r.phone ?? "—"}</td>
-            <td>{r.email ?? "—"}</td>
+            <td>{r.phone ?? "-"}</td>
+            <td>{r.email ?? "-"}</td>
             <td>{r.description}</td>
             <td>
               {r.image_url && (
@@ -110,12 +110,12 @@ export default async function Home({
           <FormDialog
             buttonLabel="Add"
             fields={[
-              { label: "Restaurant Name", name: "restaurant_name", type: "text" },
-              { label: "Address", name: "address", type: "text" },
-              { label: "Phone", name: "phone", type: "text" },
-              { label: "Email", name: "email", type: "text" },
-              { label: "Description", name: "description", type: "text" },
-              { label: "Image URL", name: "image_url", type: "text" },
+              { label: "Restaurant Name", name: "restaurant_name", type: "text", required: true },
+              { label: "Address", name: "address", type: "text",required: true },
+              { label: "Phone", name: "phone", type: "tel",required: true, pattern: "[0-9]{3}-[0-9]{3}-[0-9]{4}", placeholder: "111-111-1111" },
+              { label: "Email", name: "email", type: "email",required: true, placeholder: "brandon@example.com" },
+              { label: "Description", name: "description", type: "text",required: true },
+              { label: "Image URL", name: "image_url", type: "url",required: true, placeholder: "https://brandon-fittech.com" },
             ]}
             onSubmit={createRestaurant}
           />

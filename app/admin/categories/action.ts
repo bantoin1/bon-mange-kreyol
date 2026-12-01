@@ -26,11 +26,15 @@ export async function deleteCategory(categoryId: number) {
 
 export async function createCategory(formData: FormData) {
   const category_name = formData.get("category_name") as string;
-
+  try{
   await db.query(
     "INSERT INTO food_category (category_name) VALUES (?)",
     [category_name]
   );
-
   revalidatePath("/admin/categories");
+  return { success: true, message: "Category created successfully" };
+} catch (error) {
+  console.error("Error creating category:", error);
+  return { success: false, message: "Category already exists" };
+}
 }

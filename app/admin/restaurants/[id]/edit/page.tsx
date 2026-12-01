@@ -71,12 +71,12 @@ async function RestaurantDetails({ id }: { id: string }) {
           <FormDialog
             buttonLabel="Edit"
             fields={[
-              { label: "Restaurant Name", name: "restaurant_name", type: "text", defaultValue: restaurant.restaurant_name },
-              { label: "Address", name: "address", type: "text", defaultValue: restaurant.address },
-              { label: "Phone", name: "phone", type: "text", defaultValue: restaurant.phone ?? "" },
-              { label: "Email", name: "email", type: "text", defaultValue: restaurant.email ?? "" },
-              { label: "Description", name: "description", type: "text", defaultValue: restaurant.description ?? "" },
-              { label: "Image URL", name: "image_url", type: "text", defaultValue: restaurant.image_url ?? "" },
+              { label: "Restaurant Name", name: "restaurant_name", type: "text", defaultValue: restaurant.restaurant_name,required: true },
+              { label: "Address", name: "address", type: "text", defaultValue: restaurant.address,required: true },
+              { label: "Phone", name: "phone", type: "tel", defaultValue: restaurant.phone ?? "",required: true,pattern: "[0-9]{3}-[0-9]{3}-[0-9]{4}",placeholder:"111-111-1111" },
+              { label: "Email", name: "email", type: "email", defaultValue: restaurant.email ?? "",required: true,placeholder:"brandon@example.com" },
+              { label: "Description", name: "description", type: "text", defaultValue: restaurant.description ?? "",required: true },
+              { label: "Image URL", name: "image_url", type: "url", defaultValue: restaurant.image_url ?? "",required: true,placeholder:"https://brandon-fittech.com" },
             ]}
             onSubmit={updateRestaurant.bind(null, restaurant.restaurant_id)}
           />
@@ -92,7 +92,7 @@ async function RestaurantDetails({ id }: { id: string }) {
         <FormDialog
           buttonLabel="Add Menu Item"
           fields={[
-            { label: "Item Name", name: "item_name", type: "text" },
+            { label: "Item Name", name: "item_name", type: "text", required: true },
             {
               label: "Category",
               name: "category_id",
@@ -102,14 +102,14 @@ async function RestaurantDetails({ id }: { id: string }) {
                 value: c.category_id.toString(),
               })),
             },
-            { label: "Description", name: "description", type: "text" },
-            { label: "Price", name: "price", step: "0.01", type: "number" , min: "0"},
+            { label: "Description", name: "description", type: "text", required: true },
+            { label: "Price", name: "price", step: "0.01", type: "number" , min: "0",required: true},
            {label: "Available", name: "available", type: "select",defaultValue: "1",options: [
                           { label: "True", value: "1" },
                           { label: "False", value: "0" },
                         ],
                       },
-            { label: "Image URL", name: "image_url", type: "text" },
+            { label: "Image URL", name: "image_url", type: "url", required: true, placeholder:"https://brandon-fittech.com" },
           ]}
           onSubmit={addMenu.bind(null, restaurant.restaurant_id)}
         />
@@ -148,6 +148,7 @@ async function RestaurantDetails({ id }: { id: string }) {
                       label: "Category",
                       name: "category_id",
                       type: "select",
+                      required: true,
                       defaultValue: m.category_id?.toString() ?? "",
                       options: categories.map((c) => ({
                         label: c.category_name,
@@ -161,7 +162,7 @@ async function RestaurantDetails({ id }: { id: string }) {
                           { label: "False", value: "0" },
                         ],
                       },
-                    { label: "Image URL", name: "image_url", type: "text", defaultValue: m.image_url ?? "" },
+                    { label: "Image URL", name: "image_url", type: "url", defaultValue: m.image_url ?? "" ,required: true,placeholder:"https://brandon-fittech.com"},
                   ]}
                   onSubmit={updateMenu.bind(null, m.menu_item_id, restaurant.restaurant_id)}
                 />

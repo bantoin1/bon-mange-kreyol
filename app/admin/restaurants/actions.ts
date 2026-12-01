@@ -76,15 +76,19 @@ export async function updateMenu(
   const price = Number(formData.get("price"));
   const available = Number(formData.get("available"));
   const image_url = (formData.get("image_url") as string) || null;
-
+try{
   await db.query(
     `UPDATE menu_item 
-     SET category_id = ?, item_name = ?, description = ?, price = ?, available = ?, image_url = ?
+     SET category_id =?, item_name = ?, description =?, price = ?, available = ?, image_url = ?
      WHERE menu_item_id = ?`,
     [category_id, item_name, description, price, available, image_url, menuItemId]
   );
 
   revalidatePath(`/admin/restaurants/${restaurantId}`);
+  return { success: true, message: "Menu item updated successfully" };
+}catch (error:any) {
+  return { success: false, message: error.message || "An error occurred while updating the menu item" };
+}
 }
 export async function deleteMenu(menu_item_id: number, restaurant_id: number) {
   await db.query("DELETE FROM menu_item WHERE menu_item_id = ?", [menu_item_id]);
