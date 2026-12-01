@@ -44,6 +44,7 @@ const SAMPLE_DATA = [
   ["restaurant", "Restaurant.csv"],
   ["menu_item", "MenuItem.csv"],
   ["customer", "Customer.csv"],
+  ["admin", "Admin.csv"],
   ["order", "Order.csv"],
   ["order_item", "OrderItem.csv"],
 ];

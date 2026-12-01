@@ -136,7 +136,7 @@ The script:
 1. creates `.env.local` if it is missing (see section 5);
 2. connects to MySQL and creates the database `DB_NAME` if it does not exist;
 3. runs `scripts/schema.sql` if any of the 7 tables are missing;
-4. if the database is empty, loads the CSV seed data in foreign-key order (`food_category`, `restaurant`, `menu_item`, `customer`, `order`, `order_item`) inside a single transaction.
+4. if the database is empty, loads the CSV seed data in foreign-key order (`food_category`, `restaurant`, `menu_item`, `customer`, `admin`, `order`, `order_item`) inside a single transaction.
 
 It never drops or overwrites anything, so it is safe to run again. The full setup in section 7 runs these same steps automatically.
 
@@ -159,16 +159,26 @@ The script sees that the tables exist but are empty, and only loads the data.
 
 ### Seed data
 
+The files in `scripts/data/` are an export of the development database.
+
 | Table | Rows | Contents |
 |---|---|---|
-| `food_category` | 8 | Categories such as Plats Principaux, Fritay, Desserts |
-| `restaurant` | 5 | Sample Haitian restaurants with addresses, contact details, and descriptions |
-| `menu_item` | 36 | Dishes with prices, descriptions, availability |
-| `customer` | 15 | Sample customers (no passwords, so they cannot log in) |
-| `order` | 20 | Past orders with statuses |
+| `food_category` | 6 | Seafood, Sides, Food, Drinks, Desserts, Drinks 2 |
+| `restaurant` | 7 | Restaurants with addresses, contact details, descriptions, and image links |
+| `menu_item` | 17 | Dishes with prices, descriptions, availability, and image links (7 have no category) |
+| `customer` | 22 | Customers with contact details and a password |
+| `admin` | 1 | One admin account |
+| `order` | 22 | Past orders with statuses |
 | `order_item` | 50 | The lines of those orders |
 
-To log in, register a new customer at `/customer/register` and an admin at `/admin/register`.
+**Demo logins.** Every seed customer and the seed admin have the password **`password123`**. The CSV files store it as a bcrypt hash, the same way the app saves passwords.
+
+| Area | Email | Password |
+|---|---|---|
+| Customer (`/customer/login`) | `marie.pierre@example.com`, or any email in [`Customer.csv`](scripts/data/Customer.csv) | `password123` |
+| Admin (`/admin/login`) | `brandon@gmail.com` | `password123` |
+
+You can also register new accounts at `/customer/register` and `/admin/register`.
 
 ## 7. Run Instructions
 
@@ -194,8 +204,8 @@ Then open <http://localhost:3000>. This assumes `.env.local` exists (section 5) 
 
 ### First use
 
-1. On the home page choose **Log in Customer**, then **Register** to create a customer account.
-2. For the admin area, go back to the home page, choose **Log in Admin**, then **Register** to create an admin account.
+1. On the home page choose **Log in Customer** and use a demo login from section 6 (for example `marie.pierre@example.com` / `password123`), or choose **Register** to create a new account.
+2. For the admin area, go back to the home page, choose **Log in Admin** and log in with `brandon@gmail.com` / `password123`, or register a new admin account.
 
 ## 8. ERD and Schema Discussion
 
@@ -404,10 +414,12 @@ The script builds a temporary database from `scripts/schema.sql` and the seed da
 | NOT NULL | Restaurant without a name | Rejected (`ER_BAD_NULL_ERROR`) |
 | CHECK | Negative menu price (insert and update); order line with quantity 0; negative unit price; negative order total | Rejected (`ER_CHECK_CONSTRAINT_VIOLATED`) |
 | NO ACTION | Delete a customer who has orders; delete a category still in use | Blocked (`ER_ROW_IS_REFERENCED_2`) |
-| App-level set null | Delete a category the way the admin screen does | Category deleted; its 7 menu items kept with no category |
-| CASCADE | Delete restaurant #1 | Its 8 menu items and 3 orders removed |
-| CASCADE | Delete a menu item that appears in past orders | Its 4 order lines removed |
-| JOIN | Order details query for order #1 | One row per order line (3 rows) |
+| App-level set null | Delete a category the way the admin screen does (category #6, Sides) | Category deleted; its 3 menu items kept with no category |
+| CASCADE | Delete restaurant #4 | Its 10 menu items and 13 orders removed |
+| CASCADE | Delete a menu item that appears in past orders (#25, Kabrit Nan Sos) | Its 9 order lines removed |
+| JOIN | Order details query for order #5 | One row per order line (2 rows) |
+
+The tests pick these rows from the seed data when they run, so they keep working if `scripts/data/` is replaced with a new export.
 
 ### Login, API, and access control (against the running app)
 

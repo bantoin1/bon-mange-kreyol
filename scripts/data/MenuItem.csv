@@ -1,37 +1,18 @@
 menu_item_id,restaurant_id,category_id,item_name,description,price,available,image_url
-1,1,1,Griot,Fried marinated pork shoulder served with pikliz and bannann peze.,16.99,1,/menu-items/griot.jpg
-2,1,1,Tasso Kabrit,Fried seasoned goat chunks with sos ti malice.,18.99,1,/menu-items/tasso-kabrit.jpg
-3,1,1,Poul Nan Sos,Stewed chicken in a tomato and epis creole sauce.,14.99,1,/menu-items/poul-nan-sos.jpg
-4,1,4,Diri Ak Djon Djon,Black mushroom rice with lima beans.,6.99,1,/menu-items/diri-ak-djon-djon.jpg
-5,1,4,Diri Kole Ak Pwa,Rice cooked with red kidney beans.,5.99,1,/menu-items/diri-kole-ak-pwa.jpg
-6,1,6,Pikliz,"Spicy pickled cabbage, carrot, and scotch bonnet slaw.",3.50,1,/menu-items/pikliz.jpg
-7,1,6,Bannann Peze,Twice-fried green plantains.,4.99,1,/menu-items/bannann-peze.jpg
-8,1,8,Ji Grenadya,Fresh passion fruit juice.,3.99,1,/menu-items/ji-grenadya.jpg
-9,2,1,Legim,"Stewed eggplant, cabbage, chayote, and spinach with beef.",15.49,1,/menu-items/legim.jpg
-10,2,1,Tasso Bèf,Fried seasoned beef with pikliz.,17.49,1,/menu-items/tasso-b-f.jpg
-11,2,4,Diri Blan Ak Sos Pwa,White rice with black bean sauce.,5.99,1,/menu-items/diri-blan-ak-sos-pwa.jpg
-12,2,4,Mayi Moulen,Cornmeal cooked with beans and coconut.,6.49,1,/menu-items/mayi-moulen.jpg
-13,2,3,Bouyon Bèf,"Hearty beef soup with dumplings, yam, and vegetables.",12.99,1,/menu-items/bouyon-b-f.jpg
-14,2,7,Pen Patat,Sweet potato pudding with coconut and spices.,4.99,1,/menu-items/pen-patat.jpg
-15,2,8,Kremas,Creamy coconut and rum-flavored liqueur drink (non-alcoholic version).,5.49,0,/menu-items/kremas.jpg
-16,3,5,Lambi Nan Sos,Conch stewed in creole sauce.,22.99,1,/menu-items/lambi-nan-sos.jpg
-17,3,5,Pwason Fri,Whole fried red snapper with pikliz.,21.99,1,/menu-items/pwason-fri.jpg
-18,3,5,Kribich Kreyol,Shrimp sauteed in spicy creole sauce.,19.99,1,/menu-items/kribich-kreyol.jpg
-19,3,5,Aransò,Smoked herring sauteed with peppers and onions.,13.99,1,/menu-items/arans.jpg
-20,3,3,Kalalou Djon Djon,Okra and black mushroom stew with crab.,16.49,1,/menu-items/kalalou-djon-djon.jpg
-21,3,4,Diri Ak Pwa Nwa,Rice with black beans.,5.99,1,/menu-items/diri-ak-pwa-nwa.jpg
-22,3,8,Cola Champagne,Classic Haitian cream soda.,2.99,1,/menu-items/cola-champagne.jpg
-23,4,3,Soup Joumou,"Traditional pumpkin soup with beef, pasta, and vegetables.",13.99,1,/menu-items/soup-joumou.jpg
-24,4,1,Poul Fri,Fried seasoned chicken with sos ti malice.,13.99,1,/menu-items/poul-fri.jpg
-25,4,1,Kabrit Nan Sos,Goat stewed in creole sauce.,18.49,1,/menu-items/kabrit-nan-sos.jpg
-26,4,6,Banan Bouyi,Boiled green plantains.,3.99,1,/menu-items/banan-bouyi.jpg
-27,4,7,Blan Manje,Coconut milk custard with cinnamon.,4.49,1,/menu-items/blan-manje.jpg
-28,4,7,Gato Bè,Haitian butter cake.,3.99,1,/menu-items/gato-b.jpg
-29,4,8,Ji Kowosòl,Soursop juice blended with milk.,4.49,1,/menu-items/ji-kowos-l.jpg
-30,5,2,Akra,Crispy malanga fritters.,5.99,1,/menu-items/akra.jpg
-31,5,2,Marinad,Seasoned flour fritters.,4.99,1,/menu-items/marinad.jpg
-32,5,2,Fritay Platter,"Griot, akra, marinad, bannann peze, and pikliz.",19.99,1,/menu-items/fritay-platter.jpg
-33,5,2,Pate Kode,Fried pastry filled with spiced ground beef.,3.49,1,/menu-items/pate-kode.jpg
-34,5,2,Bannann Peze Ak Sòs,Fried plantains with spicy dipping sauce.,5.49,1,/menu-items/bannann-peze-ak-s-s.jpg
+24,4,9,Poul Fri,Fried seasoned chicken with sos ti malice.,14.50,1,https://th.bing.com/th/id/OIP.xmQIF-Sp5b81RgbNBwPpjAHaFj?w=235&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+25,4,,Kabrit Nan Sos,Goat stewed in creole sauce.,18.49,1,https://th.bing.com/th/id/OIP.k72rdW_rYA07vwbLlhAPnwHaEK?w=305&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+26,4,6,Banan Bouyi,Boiled green plantains.,3.99,1,https://th.bing.com/th/id/OIP.cpEut6-tTCrMx72wqwAjXwHaJ4?w=200&h=267&c=7&r=0&o=7&pid=1.7&rm=3
+27,4,7,Blan Manje,Coconut milk custard with cinnamon.,4.49,1,https://th.bing.com/th/id/OIP.tl16ZaXbmvoYDWVgXhgS1AHaFU?w=251&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3
+28,4,7,Gato Bè,Haitian butter cake.,3.99,1,https://th.bing.com/th/id/OIP.wZ7INAx-H9p2GaWt9j1vNwHaHa?w=196&h=197&c=7&r=0&o=7&pid=1.7&rm=3
+29,4,8,Ji Kowosòl,Soursop juice blended with milk.,4.49,1,https://th.bing.com/th/id/OIP.U4dM5YCg8hsHmo688AsEXQHaJ4?w=132&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+30,5,6,Akra,Crispy malanga fritters.,5.99,1,https://th.bing.com/th/id/OIP.MAwXgqkl-v8Lg3xyIsNlwwHaE7?w=271&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+31,5,,Marinad,Seasoned flour fritters.,4.99,1,/menu-items/marinad.jpg
+32,5,,Fritay Platter,"Griot, akra, marinad, bannann peze, and pikliz.",19.99,1,/menu-items/fritay-platter.jpg
+33,5,,Pate Kode,Fried pastry filled with spiced ground beef.,3.49,1,/menu-items/pate-kode.jpg
+34,5,,Bannann Peze Ak Sòs,Fried plantains with spicy dipping sauce.,5.49,1,/menu-items/bannann-peze-ak-s-s.jpg
 35,5,6,Patat Fri,Fried sweet potato.,4.49,1,/menu-items/patat-fri.jpg
 36,5,8,Prestige,Haitian lager style malt beverage (non-alcoholic).,3.49,1,/menu-items/prestige.jpg
+37,4,,Bouillon,This is a description,23.00,23,https://images.pexels.com/photos/39422920/pexels-photo-39422920.jpeg
+38,4,9,Bannann peze,Food,23.00,1,https://th.bing.com/th/id/OIP.ym1J9m3hwnCxN3a9O1Vg4AHaE7?w=273&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3
+44,4,,Item,a sweet description,2.00,1,https://images.pexels.com/photos/11236793/pexels-photo-11236793.jpeg?cs=srgb&dl=pexels-ankit-11236793.jpg&fm=jpg
+45,4,15,"s,mdksam",asdasd,23.00,1,http://localhost:3000/admin/restaurants/4/edit

@@ -1,16 +1,23 @@
-customer_id,first_name,last_name,email,phone,address
-1,Jean,Baptiste,jean.baptiste@example.com,305-555-0509,"4606 NE 79th St, Miami, FL 33138"
-2,Marie,Pierre,marie.pierre@example.com,718-555-3757,"2386 Church Ave, Brooklyn, NY 11226"
-3,Wilson,Joseph,wilson.joseph@example.com,305-555-9035,"1524 Morton St, Mattapan, MA 02126"
-4,Nadège,Louis,nadege.louis@example.com,347-555-7012,"620 NW 54th St, Miami, FL 33127"
-5,Fritz,Charles,fritz.charles@example.com,305-555-1635,"3682 Rogers Ave, Brooklyn, NY 11225"
-6,Guerline,Etienne,guerline.etienne@example.com,718-555-8379,"9963 NE 79th St, Miami, FL 33138"
-7,Kervens,Desir,kervens.desir@example.com,305-555-9295,"3357 Church Ave, Brooklyn, NY 11226"
-8,Roseline,Augustin,roseline.augustin@example.com,347-555-6973,"3711 Morton St, Mattapan, MA 02126"
-9,Daniel,Moreau,daniel.moreau@example.com,786-555-9754,"4657 NW 54th St, Miami, FL 33127"
-10,Stephanie,Dorvil,stephanie.dorvil@example.com,305-555-2715,"7024 Rogers Ave, Brooklyn, NY 11225"
-11,Jacques,Toussaint,jacques.toussaint@example.com,617-555-4652,"2647 NE 79th St, Miami, FL 33138"
-12,Fabienne,Jean-Louis,fabienne.jeanlouis@example.com,718-555-5614,"1774 Church Ave, Brooklyn, NY 11226"
-13,Michael,Thompson,michael.thompson@example.com,305-555-6324,"1684 Morton St, Mattapan, MA 02126"
-14,Sabine,Noel,sabine.noel@example.com,617-555-5735,"9991 NW 54th St, Miami, FL 33127"
-15,Patrick,Celestin,patrick.celestin@example.com,617-555-0811,"7627 Rogers Ave, Brooklyn, NY 11225"
+customer_id,first_name,last_name,email,phone,address,password
+1,Jean,Baptiste,jean.baptiste@example.com,305-555-0509,"4606 NE 79th St, Miami, FL 33138",$2b$10$l9xlR3fpPDLl9HEkGmUSkuGjLcQqIoxXIQbUDbtr3qHYXE0Pj6YkK
+2,Marie,Pierre,marie.pierre@example.com,718-555-3757,"2386 Church Ave, Brooklyn, NY 11226",$2b$10$F1wjJIPOdbHQLAJJc9PCZ.rtg6CJG0GAaYYrCSJq2hshWrI.GrvMC
+3,Wilson,Joseph,wilson.joseph@example.com,305-555-9035,"1524 Morton St, Mattapan, MA 02126",$2b$10$74R5t4mO0eTesx2dRjzZJOaNLQf8pwiU3l3EtE1yVKGFjv5SJLBGO
+4,Nadège,Louis,nadege.louis@example.com,347-555-7012,"620 NW 54th St, Miami, FL 33127",$2b$10$4dV7sQekPRILRUFVWyDmfu5ETszHHCy/U0wHBWhNIkJC.ADkJtrEy
+5,Fritz,Charles,fritz.charles@example.com,305-555-1635,"3682 Rogers Ave, Brooklyn, NY 11225",$2b$10$6pm7O8FTlKiVJ58a48xb8.k3EAvzGF55uKL4I.v5A2bJVJu8QljlW
+6,Guerline,Etienne,guerline.etienne@example.com,718-555-8379,"9963 NE 79th St, Miami, FL 33138",$2b$10$HAF/8TpZC39rG8OxAJTj/erfJG5rKkj3wuMRZtIlIszfsO7wQsjqS
+7,Kervens,Desir,kervens.desir@example.com,305-555-9295,"3357 Church Ave, Brooklyn, NY 11226",$2b$10$KyW/dl2rQUZJr6VcWS7FH.ejX3ZUyClJZCH.2JQFQCyba6ylxKfq6
+8,Roseline,Augustin,roseline.augustin@example.com,347-555-6973,"3711 Morton St, Mattapan, MA 02126",$2b$10$iQNEkafFrjpYeiu0vBwmtOSVHdxT//SCxi8XwvfwlJp9ZLTtbdhkm
+9,Daniel,Moreau,daniel.moreau@example.com,786-555-9754,"4657 NW 54th St, Miami, FL 33127",$2b$10$PR/SzQpIJUPv0BiGX0zPpuWBNW3rkhJ3c4SYa3dUrcYQODQLtbX6G
+10,Stephanie,Dorvil,stephanie.dorvil@example.com,305-555-2715,"7024 Rogers Ave, Brooklyn, NY 11225",$2b$10$XjwHUFjf74JAdAb6sxY6HuzP5vhwv8fV.ZOdFWF.z9WZwr9NPxlM6
+11,Jacques,Toussaint,jacques.toussaint@example.com,617-555-4652,"2647 NE 79th St, Miami, FL 33138",$2b$10$ypDcNSQvAvZBDhhU0dbATugG4EGbOikyVQZjqWZbg7p/.6Qpqlelq
+12,Fabienne,Jean-Louis,fabienne.jeanlouis@example.com,718-555-5614,"1774 Church Ave, Brooklyn, NY 11226",$2b$10$vT30cSWfpGWZ.Jl3.U1asumwn9/4wZcd49dtkPNk3Gjq4vA2SY/1m
+13,Michael,Thompson,michael.thompson@example.com,305-555-6324,"1684 Morton St, Mattapan, MA 02126",$2b$10$/mHqPWtl289sU/FCa1emq.VnI9Xf//Q6xGUeyohtODOV2zJG.gamm
+14,Sabine,Noel,sabine.noel@example.com,617-555-5735,"9991 NW 54th St, Miami, FL 33127",$2b$10$1KWqrEGLz978vxBVLfXohOZLrsbXgIBa7dhe3LISm/gxcXShSWpay
+15,Patrick,Celestin,patrick.celestin@example.com,617-555-0811,"7627 Rogers Ave, Brooklyn, NY 11225",$2b$10$qGMXwmZkp.rhtJ08lN4kB.EaHKpFeztHWrnMfA0RjzlmiCRHSe5AO
+16,Guest,Customer,guest@gmail.com,,,$2b$10$KJ64VfTHtP6vxtE8KyghT.pRcOQyBEB2YSYPK6UP.Sv.azus53tl.
+17,Brandon,antoine,b.antoine@my.fit.edu,3213213213,fitaddress,$2b$10$QtGCjXVKXH3MdJBnfjQ6t.FgA8J9Qvc14/OG4fCWtHEuS14a8eKKK
+18,Josh,Antoine,josh@gmail.com,3213213212,asdasdas,$2b$10$LMV6Hq9UnKOL15Ykz83hAeOyRak8Dis.YnWxsC.MQXBMQ5A0FhMfi
+19,Brandon,Antoine,Brandon@gmail.com,3213212323,asdsadjk,$2b$10$DXf5ihndskj/Pzwvh27bye0bU8TPHgTXsbj0NnMM8DES7kmqeF3Da
+20,Ben,James,asdsad@gmail.com,asdas,asdasd,$2b$10$cLR4H4f7Io/D38s5cy71vuhtNVTUx8W2IWyeGp4B5h0wBDThmHKK6
+21,a,a,asdas@lkldskfds.com,sadas,sadas,$2b$10$j8ckRKq.20MwbnYCBjhbYe82YPcvroOcKt7wwuMXzoOLyeem9fy5G
+22,asdsa,asdsa,asdsa@gmail.com,23123,asdsa,$2b$10$nDqYkYrLMuYloXl15Gx4U.3Pucl6epQvvtoSirARtuliMWhvSEgVi
